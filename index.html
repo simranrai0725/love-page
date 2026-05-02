@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 💖</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: #db93b0;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #830a32;
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            background: #ee2367;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #f04e84;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #000000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Reasons Why I Love You 💕</h1>
+
+    <button onclick="showLove()">Click Me 💌</button>
+
+    <div id="message"></div>
+
+    <script>
+        let reasons = [
+            "You make me feel so special 💖",
+            "You listen to my nonsense 😂",
+            "You always care for me 🥺",
+            "You make me feel safe ❤️",
+            "You're my favorite person 🌍",
+            "Life is better with you 💫",
+            "I love spending time with you 😊"
+        ];
+
+        function showLove() {
+            let random = Math.floor(Math.random() * reasons.length);
+            document.getElementById("message").innerText = reasons[random];
+        }
+    </script>
+
+</body>
+</html>
